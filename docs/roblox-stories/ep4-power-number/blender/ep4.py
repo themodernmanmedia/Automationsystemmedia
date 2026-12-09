@@ -348,6 +348,7 @@ if __name__ == "__main__":
     shot, out = int(argv[0]), argv[1]
     build(shot)
     setup_render(out, "--preview" in argv)
+    bpy.context.scene.render.use_overwrite = False   # resume: skip frames already rendered
     if "--save" in argv:
         bpy.ops.wm.save_as_mainfile(filepath=argv[argv.index("--save") + 1])
     if "--still" in argv:
