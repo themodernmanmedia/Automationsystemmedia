@@ -6,7 +6,7 @@ Each needs fresh research before scripting; these are leads, not facts.
 1. Breakfast is the most important meal of the day
 2. Diamond engagement rings / "two months' salary"
 3. Drinking 8 glasses of water a day
-4. Brushing with a pea-sized… actually a full stripe of toothpaste
+4. A full stripe of toothpaste on the brush
 5. "Best before" dates
 6. Gift cards
 7. Bottled water
