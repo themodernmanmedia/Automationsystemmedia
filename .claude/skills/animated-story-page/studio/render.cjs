@@ -86,7 +86,7 @@ async function video() {
   const ss = (from / TL.fps).toFixed(3), dur = ((to - from) / TL.fps).toFixed(3);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', path.join(tmp, 'list.txt'),
     '-ss', ss, '-t', dur, '-i', path.join(out, 'master.wav'),
-    '-vf', 'noise=alls=5:allf=t', '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', String(TL.fps),
+    '-vf', 'noise=alls=3:allf=t', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-maxrate', '10M', '-bufsize', '20M', '-pix_fmt', 'yuv420p', '-r', String(TL.fps),
     '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-shortest', '-movflags', '+faststart', final], { stdio: 'inherit' });
   console.log('video ->', final);
 }
