@@ -15,6 +15,11 @@ Topic score: Relatable 3 · Surprise 3 · Sourceable 2 · Visual 3 · Debate 3 =
 | X1 | "General Foods invented the slogan in 1944 to sell Grape-Nuts." | Only food blogs / opinion pieces; no original ad found | **drop** |
 | X2 | "Kellogg's coined the phrase as an ad slogan in 1917." | Conflates Cooper's article with company advertising | **drop** |
 
+## On-screen art notes
+- Newspaper ("The Morning Clarion", "DOCTORS SAY: EAT A HEARTY BREAKFAST") is **illustrative**, not a reproduction; disclosed in the pinned comment.
+- "Sunny Flakes" is a fictional brand. Real names shown only as labels/plain text (Grape-Nuts, Corn Flakes, Beech-Nut, Good Health) in factual context.
+- People are generic silhouettes with name labels — no likenesses.
+
 ## Accuracy guardrails for this episode
 - Don't say breakfast is bad or unhealthy. The evidence is about **weight loss in adults**; it says nothing against breakfast for kids or anyone who's hungry.
 - Cooper's line is quoted as written ("the breakfast", "in many ways").

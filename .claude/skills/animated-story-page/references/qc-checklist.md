@@ -10,8 +10,9 @@
 - [ ] Sign-off and closing filing shot used as written.
 
 ## Craft
+- [ ] Contact sheet (`build/contact.png`) reviewed; nothing reads as the wrong object, nothing overlaps captions.
 - [ ] Hook is a line of dialogue inside 3 s.
-- [ ] 26–34 shots, none over 6 s; style switch present↔archive happens.
+- [ ] Picture changes every ~3–4 s (shots or `camera.cuts`); style switch present↔archive happens.
 - [ ] Rook on-model in every shot (tuft, amber eyes, cardigan, tie, glasses).
 - [ ] Captions readable on a phone, inside the 9:16 safe zone (avoid bottom 20 % UI area for key text).
 - [ ] Audio: VO clear over music; SFX on stamped years and key actions.
@@ -19,4 +20,5 @@
 
 ## Packaging & compliance
 - [ ] Cover text 3–5 words; caption recap; sources in pinned comment.
-- [ ] AI generation and any paid partnership disclosed.
+- [ ] Synthetic (AI) voices and any paid partnership disclosed.
+- [ ] Made with Rook Studio only — no Higgsfield/vidIQ/other paid generation.
